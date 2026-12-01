@@ -1,5 +1,5 @@
 
-# wrapped-elements
+# Wrapped Elements
 
 [HTMLElements](https://developer.mozilla.org/docs/Web/API/HTMLElement) wrapped like hot burritos!
 
@@ -70,6 +70,6 @@ https://joakimch.github.io/TRNG-Mind-Over-Matter-Experiments (in the experiments
 
 This is done so we can easily return the `HTMLElement` instead of having to follow it with `.element`.
 
-# End of the world
+## Browser example
 
-No, maybe just this readme.
+Serve the repository over HTTP and open [testing/smoke.html](testing/smoke.html) for a self-contained example that checks element construction and event handling.

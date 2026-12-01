@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Wrapped Elements smoke test</title>
+<body>
+<output id="result">Pending</output>
+<script type="module">
+import {e} from '../wrapped-elements.js'
+
+const button = e.button.id('counter')('Increment')
+const count = e.output('0')
+let clicks = 0
+button.addEventListener('click', () => { count.textContent = String(++clicks) })
+document.body.append(e.div(button, count))
+
+button.click()
+document.getElementById('result').textContent =
+  document.querySelector('#counter') === button && count.textContent === '1'
+    ? 'Pass' : 'Fail'
+</script>
+</body>
+</html>
